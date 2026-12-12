@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>OAuth Callback</title></head>
+<body>
+  <p>Authorization complete. Copy the full URL from your browser address bar and send it to Meca.</p>
+  <pre id="out"></pre>
+  <script>
+    const p = new URLSearchParams(location.search);
+    document.getElementById('out').textContent = p.get('code') ? 'Code received: ' + p.get('code') : 'No code in URL.';
+  </script>
+</body>
+</html>
